@@ -1,0 +1,38 @@
+ Linux Command Spotlight: useradd
+One of the most important Linux commands in daily operations is useradd.
+
+👉 useradd is used to create new user accounts in Linux.
+
+💡 Why it matters in DevOps & System Administration:
+When working on Linux servers, cloud environments, or team systems, creating user accounts with proper access is essential for secure administration and collaboration.
+
+🛠 Real-time Example:
+
+sudo useradd devuser
+Creates a basic user account named devuser.
+
+sudo useradd -m john
+Creates user john with a home directory.
+
+sudo useradd -m -s /bin/bash syed
+Creates user with home directory and Bash shell.
+
+sudo useradd -u 1050 appuser
+Creates user with a specific UID.
+
+sudo useradd -g developers tester
+
+Creates user with primary group developers.
+
+sudo useradd -G sudo,docker adminuser
+Creates user and adds to supplementary groups.
+
+sudo passwd devuser
+Sets password for the new user.
+
+🔍 Common Flags:
+-m = Create home directory
+-s = Login shell
+-u = Specific user ID
+-g = Primary group
+-G = Additional groups
