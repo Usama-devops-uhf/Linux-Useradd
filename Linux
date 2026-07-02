@@ -36,3 +36,44 @@ Sets password for the new user.
 -u = Specific user ID
 -g = Primary group
 -G = Additional groups
+
+
+1. Process management
+
+- bg: Resume a suspended job in the background
+- fg: bring a job to the foreground
+- uptime: Show how long the system has been running
+- time: Measure program running time
+
+2. Disk Management
+
+- df: Report file system disk space usage
+- du: Estimate file space usage
+- fdisk: Partition table manipulator for Linux
+- lsblk: List information about block devices
+- mount: Mount a file system
+- umount: unmount a file system
+- parted: A partition manipulation program
+- mkfs: Create a file system
+
+3. Networking
+
+- ifconfig: configure network interfaces
+- ip: show/manipulate routing, devices, and tunnels
+- ping: send ICMP echo to network hosts
+- netstat: Network statistics
+- traceroute: trace the route packets take to a network host
+- dig: DNS lookup
+- ss: display socket statistics(useful for diagnosing network issues)
+- telnet: Network interface to the telnet protocol
+- iptables: Administration tool for ip4 packet filtering and NAT
+- ufw: Uncomplicated firewall(frontend for iptables)
+- rsync: remote file and directory synchronization(useful for backups)
+
+4. Filesystem Permission and Security
+
+- chmod: change file permission
+- chown; change file owner and group
+- chgrp: change group ownership of a file
+- setfacl: Set access control list(ACL) for file permission
+- getfacl: Get access control list for file permissions.
